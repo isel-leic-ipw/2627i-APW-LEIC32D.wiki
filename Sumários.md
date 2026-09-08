@@ -14,7 +14,7 @@
 # Git, GitHub (10-9-2026)
 
 - Comandos - init, status, add, commit, push, pull 
-<!-->
+<!--->
 ---
 
 # Enquadramento da UC de IPW. Linguagem JavaScript (11-9-2025)
@@ -606,4 +606,4 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 
   
-<!-->
+<!--->
