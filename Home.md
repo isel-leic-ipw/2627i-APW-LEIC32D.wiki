@@ -1,3 +1,6 @@
+https://meet.google.com/icz-qoms-hpw
+
+
 ## ISEL - Arquitetura e Programação Web
 ### LEIC32D - Inverno de 2026/2027
 Aulas de Arquitetura e Programação Web turma LEIC32D no inverno de 2026/2027
