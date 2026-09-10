@@ -22,6 +22,6 @@ Filipe Freitas
 
 Dia      | Horas         | Sala
 -------- | --------------| ------
-3ª feira | 14:00 - 16:00 | G.2.06
+3ª feira | 14:00 - 16:00 | LS2
 5ª feira | 14:00 - 16:00 | LH3
 
