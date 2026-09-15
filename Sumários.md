@@ -15,10 +15,10 @@
 
 - Comandos - init, status, add, commit, push, pull 
 - Introdução ao Javascript e ao Node.js
-<!--
+
 ---
 
-# Enquadramento da UC de IPW. Linguagem JavaScript (11-9-2025)
+# Enquadramento da UC de APW. Linguagem JavaScript (15-9-2025)
 
 - World Wide Web (WWW)
   - História
@@ -71,7 +71,7 @@
 [Eloquent Javascript - Capitulo 4](https://eloquentjavascript.net/04_data.html)
 
 
-# Linguagem JavaScript: Funções (15-9-2025)
+# Linguagem JavaScript: Funções
 ---
 
 - As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
@@ -92,6 +92,8 @@
 [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
 
 ---
+
+<!--
 
 # Linguagem JavaScript: Funções Continuação (17-9-2025)
 
