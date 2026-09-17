@@ -187,3 +187,51 @@ const sum = reduce(numbers, (acc, n) => acc + n, 0)
 
 // sum: 10
 ```
+
+### 10. `filterPropertiesN(propNames,objs)`
+
+Receives a string array in `propNames` and an object array in `objs`.  
+Returns a new object array with objects produced by applying the `filterProperties` function with `propNames` to each object in `objs`.
+
+**NOTE:** In this implementation, the usage of any cycle instruction (`for`/`while`) or the `Array.forEach` method reduces the grade by 50%.
+
+**Example:**
+
+```javascript
+const objs = [
+   {a: 1, b: 'Thor', c: [1,2,3], d: {x: 10}, e: 2, f: 'Captain America'},
+   {b: 'Hulk', a: [1,2,3], d: {x: 10}, e: 2, g: false}, 
+   {x: 'Vision', y: false}
+]
+
+const props = ['b', 'd', 'g', 'a']
+const objsFiltered = filterPropertiesN(props, objs)
+/*
+ objsFiltered: [
+   {a: 1, b: 'Thor', d: {x: 10}},
+   {b: 'Hulk', a: [1,2,3], d: {x: 10}, g: false}, 
+   { }
+ ]
+*/
+
+   ```
+
+### 11. Console Customization
+
+### Override `console.log`
+
+Write a JavaScript function that overrides the default `console.log` behavior so that every message logged to the console is automatically prefixed with the current date and time.  
+
+**Note:** You can use `Date()` to get a string with the current date and time in the default format.  
+
+**Example:**
+
+```javascript
+console.log("Hello, world!");
+```
+Output:
+```
+Mon Sep 15 2025 10:42:30 GMT+0000 (Coordinated Universal Time) - Hello, world!
+```
+
+
