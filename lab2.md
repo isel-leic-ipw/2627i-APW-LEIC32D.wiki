@@ -7,7 +7,7 @@ Create a separate module containing example code that imports this module and de
 
 ## Unit Tests with Mocha
 
-Write a set of **unit tests** for the functions from **Exercise 9 and 10 ** using the **Mocha** testing framework.  
+Write a set of **unit tests** for the functions from **Exercise 9 and 10** using the **Mocha** testing framework.  
 The tests should verify that each function behaves correctly with various inputs, including edge cases.
 
 ----
