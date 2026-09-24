@@ -93,7 +93,7 @@
 
 ---
 
-# Node.js: Introdução (22-9-2025)
+# Node.js: Introdução (24-9-2025)
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -116,7 +116,7 @@
      - npm run test
 ---
 
-# Node.js: Modelo assíncrono (22-9-2025)
+# Node.js: Modelo assíncrono (24-9-2025)
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
 - _Felix Geisendörfer_: “everything runs in parallel except your code.”
