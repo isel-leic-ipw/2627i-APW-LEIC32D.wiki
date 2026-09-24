@@ -12,7 +12,7 @@
 | 53652 | Miguel Vasconcelos Botelho Ruivo | ✅ Presente |
 | 53660 | Pedro Miguel Dias O'Connor Shirley | ✅ Presente |
 | 53695 | Guilherme Tomas Alves Salgado Gama Mira | ✅ Presente |
-| 53726 | Filipa Luz Justino | ✅ Presente / ❌ Faltou |
+| 53726 | Filipa Luz Justino | ✅ Presente |
 | 53772 | João Pedro Martins Ramos | ✅ Presente |
 | 53774 | Mário João Morais Serra Soares | ✅ Presente |
 | 53776 | Pedro Manuel Rolo da Cruz | ✅ Presente / ❌ Faltou |
@@ -35,9 +35,12 @@
 | 54134 | João Amaral Pinto Coelho | ✅ Presente |
 | 54135 | Guilherme Estanislau dos Reis | ✅ Presente  |
 | 54151 | Rodrigo de Almeida Nicolau | ✅ Presente / ❌ Faltou |
-| 54193 | Tiago Rodrigo dos Reis Inês | ✅ Presente / ❌ Faltou |
+| 54193 | Tiago Rodrigo dos Reis Inês | ✅ Presente |
 | 47652 | Diogo Casteleiro origem LEIRT | ✅ Presente |
 | 50551 | João Gonçalves LEIC34d | ✅ Presente |
 | 52698 | Diogo Rodrigues LEIC31d? | ✅ Presente |
 | 53581 | Gonçalo Alves LEIC33d | ✅ Presente |
 | 53805 | Bernardo Gomes  origem LEIRT | ✅ Presente |
+| 53770 | Diogo Garcia  LEIC31d | ✅ Presente |
+| 53410 | Luis Alves  LEIC31d | ✅ Presente |
+
