@@ -30,13 +30,14 @@
 | 53942 | Diogo Ferreira Maia | ✅ Presente |
 | 54003 | Denis Gologan | ✅ Presente |
 | 54011 | Luati Miguel Brazão Louro | ✅ Presente |
-| 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | ✅ Presente / ❌ Faltou |
+| 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | ✅ Presente|
 | 54035 | Beatriz Oliveira Leme | ✅ Presente  |
 | 54134 | João Amaral Pinto Coelho | ✅ Presente |
 | 54135 | Guilherme Estanislau dos Reis | ✅ Presente  |
 | 54151 | Rodrigo de Almeida Nicolau | ✅ Presente / ❌ Faltou |
 | 54193 | Tiago Rodrigo dos Reis Inês | ✅ Presente / ❌ Faltou |
-| 47652 | Diogo Casteleiro LEIRT | ✅ Presente |
+| 47652 | Diogo Casteleiro origem LEIRT | ✅ Presente |
 | 50551 | João Gonçalves LEIC34d | ✅ Presente |
 | 52698 | Diogo Rodrigues LEIC31d? | ✅ Presente |
 | 53581 | Gonçalo Alves LEIC33d | ✅ Presente |
+| 53805 | Bernardo Gomes  origem LEIRT | ✅ Presente |
