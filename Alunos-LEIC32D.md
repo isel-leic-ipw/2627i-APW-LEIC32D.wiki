@@ -27,7 +27,7 @@
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | ✅ Presente |
 | 53922 | Pedro Henrique Machado Silva Amorim | ✅ Presente |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | ✅ Presente |
-| 53942 | Diogo Ferreira Maia | ✅ Presente / ❌ Faltou |
+| 53942 | Diogo Ferreira Maia | ✅ Presente |
 | 54003 | Denis Gologan | ✅ Presente |
 | 54011 | Luati Miguel Brazão Louro | ✅ Presente |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | ✅ Presente / ❌ Faltou |
@@ -39,3 +39,4 @@
 | 47652 | Diogo Casteleiro LEIRT | ✅ Presente |
 | 50551 | João Gonçalves LEIC34d | ✅ Presente |
 | 52698 | Diogo Rodrigues LEIC31d? | ✅ Presente |
+| 53581 | Gonçalo Alves LEIC33d | ✅ Presente |
