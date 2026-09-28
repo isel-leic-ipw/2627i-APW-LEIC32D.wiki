@@ -1,6 +1,6 @@
 # Asynchronous Programming – Promises
 
-## 1 File System with Promises (Node.js)
+## Exercise 1 - File System with Promises (Node.js)
 
 Using the Node.js **Promises API** for file access, complete the tasks described below.
 
