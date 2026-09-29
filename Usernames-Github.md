@@ -25,12 +25,12 @@
 | 53922 | Pedro Henrique Machado Silva Amorim | |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | |
 | 53942 | Diogo Ferreira Maia | |
-| 54003 | Denis Gologan | m0ldstz |
+| 54003 | Denis Gologan | |
 | 54011 | Luati Miguel Brazão Louro | |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
 | 54035 | Beatriz Oliveira Leme | |
 | 54134 | João Amaral Pinto Coelho | |
-| 54135 | Guilherme Estanislau dos Reis | |
+| 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
 | 54193 | Tiago Rodrigo dos Reis Inês |Apoll011|
 | 47652 | Diogo Casteleiro origem LEIRT | |
 | 50551 | João Gonçalves LEIC34d | |
