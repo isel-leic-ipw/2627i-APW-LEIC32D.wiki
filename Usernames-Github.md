@@ -26,7 +26,7 @@
 | 53924 | Tomás Filipe Lobo da Silveira Santos | |
 | 53942 | Diogo Ferreira Maia | |
 | 54003 | Denis Gologan | m0ldstz |
-| 54011 | Luati Miguel Brazão Louro | |
+| 54011 | Luati Miguel Brazão Louro |luati-louro |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
 | 54035 | Beatriz Oliveira Leme | |
 | 54134 | João Amaral Pinto Coelho | |
