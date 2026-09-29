@@ -27,7 +27,7 @@
 | 53942 | Diogo Ferreira Maia | Maneldasformigas |
 | 54003 | Denis Gologan | m0ldstz |
 | 54011 | Luati Miguel Brazão Louro |luati-louro |
-| 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
+| 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | lucasalexandrervs |
 | 54035 | Beatriz Oliveira Leme | |
 | 54134 | João Amaral Pinto Coelho | |
 | 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
@@ -39,4 +39,3 @@
 | 53805 | Bernardo Gomes origem LEIRT | GomesPR |
 | 53770 | Diogo Garcia LEIC31d | |
 | 53410 | Luis Alves LEIC31d | |
-| 54013| Lucas Alexandre Rodrigues Vieira dos Santos | lucasalexandrervs|
