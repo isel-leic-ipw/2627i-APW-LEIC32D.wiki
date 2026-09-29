@@ -40,7 +40,7 @@
 | 53770 | Diogo Garcia LEIC31d | diogomgarcia |
 | 53410 | Luis Alves LEIC31d | |
 | 54151 | Rodrigo de Almeida Nicolau | |
-| 53822 | Martim Filipe Prates Costa | |
+| 53822 | Martim Filipe Prates Costa | costayx1 |
 | 53837 | Afonso Miguel da Costa Abranches | |
 | 53829 | Pedro Coutinho Gonçalves | |
 | 53789 | David Alvarenga Alves | OMelhorAluno |
