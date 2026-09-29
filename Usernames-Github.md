@@ -6,7 +6,7 @@
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes | |
 | 53604 | Miguel Diogo Prazeres Caldeira | |
-| 53607 | Danilo Gonçalves Mendes Pina |PinaDanilo |
+| 53607 | Danilo Gonçalves Mendes Pina | |
 | 53628 | Filipe Ribeiro de Abreu | fliplus |
 | 53638 | Martim Alexandre Felício Amaro | |
 | 53651 | Miguel Maria da Silva Evangelista | |
@@ -33,7 +33,7 @@
 | 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
 | 54193 | Tiago Rodrigo dos Reis Inês |Apoll011|
 | 47652 | Diogo Casteleiro origem LEIRT | |
-| 50551 | João Gonçalves LEIC34d | |
+| 50551 | João Gonçalves LEIC34d | JoaoGoncalves50551 |
 | 52698 | Diogo Rodrigues LEIC31d | |
 | 53581 | Gonçalo Alves LEIC33d | |
 | 53805 | Bernardo Gomes origem LEIRT | GomesPR |
