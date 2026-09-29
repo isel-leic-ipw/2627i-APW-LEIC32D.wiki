@@ -13,13 +13,13 @@
 | 53652 | Miguel Vasconcelos Botelho Ruivo | |
 | 53660 | Pedro Miguel Dias O'Connor Shirley | |
 | 53695 | Guilherme Tomas Alves Salgado Gama Mira | 53695isel|
-| 53726 | Filipa Luz Justino |filipaluz08-cpu |
+| 53726 | Filipa Luz Justino | |
 | 53772 | João Pedro Martins Ramos | |
 | 53774 | Mário João Morais Serra Soares | |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves |EstevesAlex |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva | |
-| 53808 | Lino Miguel Porto Saragoça | |
+| 53808 | Lino Miguel Porto Saragoça |LSolessC |
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
