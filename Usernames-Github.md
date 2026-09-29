@@ -36,6 +36,6 @@
 | 50551 | João Gonçalves LEIC34d | |
 | 52698 | Diogo Rodrigues LEIC31d | |
 | 53581 | Gonçalo Alves LEIC33d | |
-| 53805 | Bernardo Gomes origem LEIRT | |
+| 53805 | Bernardo Gomes origem LEIRT | GomesPR |
 | 53770 | Diogo Garcia LEIC31d | |
 | 53410 | Luis Alves LEIC31d | |
