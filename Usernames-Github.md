@@ -1,40 +1,40 @@
 | Nº | Nome | Username GitHub |
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
-| 53543 | Lara Filipa Nunes Picanço |LaraNunes07 |
-| 53572 | Guilherme Estevam Ferreira | guilhermeestevamferreira |
+| 53543 | Lara Filipa Nunes Picanço | |
+| 53572 | Guilherme Estevam Ferreira | |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes | |
 | 53604 | Miguel Diogo Prazeres Caldeira | |
-| 53607 | Danilo Gonçalves Mendes Pina | |
+| 53607 | Danilo Gonçalves Mendes Pina | PinaDanilo|
 | 53628 | Filipe Ribeiro de Abreu | fliplus |
 | 53638 | Martim Alexandre Felício Amaro | |
 | 53651 | Miguel Maria da Silva Evangelista | miguel-evangelista |
 | 53652 | Miguel Vasconcelos Botelho Ruivo | |
 | 53660 | Pedro Miguel Dias O'Connor Shirley | |
 | 53695 | Guilherme Tomas Alves Salgado Gama Mira | 53695isel|
-| 53726 | Filipa Luz Justino | |
+| 53726 | Filipa Luz Justino |filipaluz08-cpu |
 | 53772 | João Pedro Martins Ramos | |
 | 53774 | Mário João Morais Serra Soares | |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves |EstevesAlex |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva | |
-| 53808 | Lino Miguel Porto Saragoça | |
+| 53808 | Lino Miguel Porto Saragoça |LSolessC |
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | |
 | 53942 | Diogo Ferreira Maia | |
 | 54003 | Denis Gologan | m0ldstz |
-| 54011 | Luati Miguel Brazão Louro | |
+| 54011 | Luati Miguel Brazão Louro |luati-louro |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
 | 54035 | Beatriz Oliveira Leme | |
 | 54134 | João Amaral Pinto Coelho | |
 | 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
 | 54193 | Tiago Rodrigo dos Reis Inês |Apoll011|
-| 47652 | Diogo Casteleiro origem LEIRT | |
+| 47652 | Diogo Casteleiro origem LEIRT | DiogoCasteleiro|
 | 50551 | João Gonçalves LEIC34d | |
-| 52698 | Diogo Rodrigues LEIC31d | diogohsr06 |
+| 52698 | Diogo Rodrigues LEIC31d | |
 | 53581 | Gonçalo Alves LEIC33d | |
 | 53805 | Bernardo Gomes origem LEIRT | GomesPR |
 | 53770 | Diogo Garcia LEIC31d | |
