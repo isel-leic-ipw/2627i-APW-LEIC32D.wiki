@@ -22,7 +22,7 @@
 | 53808 | Lino Miguel Porto Saragoça |LSolessC |
 | 53859 | Filipa Arantes Ramos | xiriparamos |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | Ana02-02 |
-| 53922 | Pedro Henrique Machado Silva Amorim | | PedroAmorim-12 |
+| 53922 | Pedro Henrique Machado Silva Amorim | PedroAmorim-12 |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | Tomás Santos |
 | 53942 | Diogo Ferreira Maia | Maneldasformigas |
 | 54003 | Denis Gologan | m0ldstz |
