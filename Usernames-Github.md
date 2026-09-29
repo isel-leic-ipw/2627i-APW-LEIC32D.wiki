@@ -39,3 +39,4 @@
 | 53805 | Bernardo Gomes origem LEIRT | GomesPR |
 | 53770 | Diogo Garcia LEIC31d | |
 | 53410 | Luis Alves LEIC31d | |
+| 54013| Lucas Alexandre Rodrigues Vieira dos Santos | lucasalexandrervs|
