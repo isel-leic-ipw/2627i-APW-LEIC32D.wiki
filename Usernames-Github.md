@@ -34,7 +34,7 @@
 | 54193 | Tiago Rodrigo dos Reis Inês | |
 | 47652 | Diogo Casteleiro origem LEIRT | |
 | 50551 | João Gonçalves LEIC34d | |
-| 52698 | Diogo Rodrigues LEIC31d? | |
+| 52698 | Diogo Rodrigues LEIC31d | |
 | 53581 | Gonçalo Alves LEIC33d | |
 | 53805 | Bernardo Gomes origem LEIRT | |
 | 53770 | Diogo Garcia LEIC31d | |
