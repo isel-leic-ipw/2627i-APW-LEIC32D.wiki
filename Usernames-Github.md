@@ -23,7 +23,7 @@
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
-| 53924 | Tomás Filipe Lobo da Silveira Santos | |
+| 53924 | Tomás Filipe Lobo da Silveira Santos | Tomás Santos |
 | 53942 | Diogo Ferreira Maia | Maneldasformigas |
 | 54003 | Denis Gologan | m0ldstz |
 | 54011 | Luati Miguel Brazão Louro |luati-louro |
