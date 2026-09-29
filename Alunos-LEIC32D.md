@@ -20,9 +20,9 @@
 | 53790 | Hugo Filipe Matos Gomes | ✅ Presente |
 | 53799 | Leonardo Storckmann Silva | ✅ Presente |
 | 53808 | Lino Miguel Porto Saragoça | ✅ Presente  |
-| 53822 | Martim Filipe Prates Costa | ✅ Presente / ❌ Faltou |
-| 53829 | Pedro Coutinho Gonçalves | ✅ Presente / ❌ Faltou |
-| 53837 | Afonso Miguel da Costa Abranches | ✅ Presente / ❌ Faltou |
+| 53822 | Martim Filipe Prates Costa | ✅ Presente |
+| 53829 | Pedro Coutinho Gonçalves | ✅ Presente |
+| 53837 | Afonso Miguel da Costa Abranches | ✅ Presente |
 | 53859 | Filipa Arantes Ramos | ✅ Presente |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | ✅ Presente |
 | 53922 | Pedro Henrique Machado Silva Amorim | ✅ Presente |
@@ -34,7 +34,7 @@
 | 54035 | Beatriz Oliveira Leme | ✅ Presente  |
 | 54134 | João Amaral Pinto Coelho | ✅ Presente |
 | 54135 | Guilherme Estanislau dos Reis | ✅ Presente  |
-| 54151 | Rodrigo de Almeida Nicolau | ✅ Presente / ❌ Faltou |
+| 54151 | Rodrigo de Almeida Nicolau | ✅ Presente |
 | 54193 | Tiago Rodrigo dos Reis Inês | ✅ Presente |
 | 47652 | Diogo Casteleiro origem LEIRT | ✅ Presente |
 | 50551 | João Gonçalves LEIC34d | ✅ Presente |
