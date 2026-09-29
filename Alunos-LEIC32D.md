@@ -15,7 +15,7 @@
 | 53726 | Filipa Luz Justino | ✅ Presente |
 | 53772 | João Pedro Martins Ramos | ✅ Presente |
 | 53774 | Mário João Morais Serra Soares | ✅ Presente |
-| 53776 | Pedro Manuel Rolo da Cruz | ✅ Presente / ❌ Faltou |
+| 53776 | Pedro Manuel Rolo da Cruz | ✅ Presente |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves | ✅ Presente |
 | 53790 | Hugo Filipe Matos Gomes | ✅ Presente |
 | 53799 | Leonardo Storckmann Silva | ✅ Presente |
