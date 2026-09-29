@@ -33,7 +33,7 @@
 | 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
 | 54193 | Tiago Rodrigo dos Reis Inês |Apoll011|
 | 47652 | Diogo Casteleiro origem LEIRT | DiogoCasteleiro|
-| 50551 | João Gonçalves LEIC34d | |
+| 50551 | João Gonçalves LEIC34d | JoaoGoncalves50551 |
 | 52698 | Diogo Rodrigues LEIC31d | |
 | 53581 | Gonçalo Alves LEIC33d | |
 | 53805 | Bernardo Gomes origem LEIRT | GomesPR |
