@@ -2,7 +2,7 @@
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
 | 53543 | Lara Filipa Nunes Picanço | LaraNunes07 |
-| 53572 | Guilherme Estevam Ferreira | |
+| 53572 | Guilherme Estevam Ferreira | guilhermeestevamferreira |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes |brunadez09-dev |
 | 53604 | Miguel Diogo Prazeres Caldeira | |
