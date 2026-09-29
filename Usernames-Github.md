@@ -18,7 +18,7 @@
 | 53774 | Mário João Morais Serra Soares | |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves |EstevesAlex |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
-| 53799 | Leonardo Storckmann Silva |leonardosilva-leic|
+| 53799 | Leonardo Storckmann Silva |LStorckmann-LEIC|
 | 53808 | Lino Miguel Porto Saragoça |LSolessC |
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | Ana02-02 |
