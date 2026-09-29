@@ -4,7 +4,7 @@
 | 53543 | Lara Filipa Nunes Picanço | |
 | 53572 | Guilherme Estevam Ferreira | |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
-| 53594 | Bruna da Graca Vicente Fernandes | |
+| 53594 | Bruna da Graca Vicente Fernandes |brunadez09-dev |
 | 53604 | Miguel Diogo Prazeres Caldeira | |
 | 53607 | Danilo Gonçalves Mendes Pina | PinaDanilo|
 | 53628 | Filipe Ribeiro de Abreu | fliplus |
