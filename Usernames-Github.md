@@ -1,7 +1,7 @@
 | Nº | Nome | Username GitHub |
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
-| 53543 | Lara Filipa Nunes Picanço | |
+| 53543 | Lara Filipa Nunes Picanço |LaraNunes07 |
 | 53572 | Guilherme Estevam Ferreira | guilhermeestevamferreira |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes | |
