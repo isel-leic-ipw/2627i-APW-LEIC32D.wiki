@@ -28,7 +28,7 @@
 | 54003 | Denis Gologan | m0ldstz |
 | 54011 | Luati Miguel Brazão Louro |luati-louro |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | lucasalexandrervs |
-| 54035 | Beatriz Oliveira Leme | |
+| 54035 | Beatriz Oliveira Leme | biaoliveiraleme31 |
 | 54134 | João Amaral Pinto Coelho | JoaoCoelhoisel |
 | 54135 | Guilherme Estanislau dos Reis | GuilhermeIsel |
 | 54193 | Tiago Rodrigo dos Reis Inês |Apoll011|
