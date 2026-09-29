@@ -19,7 +19,7 @@
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves | |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva | |
-| 53808 | Lino Miguel Porto Saragoça | |
+| 53808 | Lino Miguel Porto Saragoça |LSolessC |
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
