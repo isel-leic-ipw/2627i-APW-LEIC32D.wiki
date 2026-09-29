@@ -19,14 +19,14 @@
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves |EstevesAlex |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva | |
-| 53808 | Lino Miguel Porto Saragoça | |
+| 53808 | Lino Miguel Porto Saragoça | LSolessC |
 | 53859 | Filipa Arantes Ramos | |
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | |
 | 53942 | Diogo Ferreira Maia | |
 | 54003 | Denis Gologan | m0ldstz |
-| 54011 | Luati Miguel Brazão Louro |luati-louro |
+| 54011 | Luati Miguel Brazão Louro | |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
 | 54035 | Beatriz Oliveira Leme | |
 | 54134 | João Amaral Pinto Coelho | |
