@@ -1,0 +1,40 @@
+| Nº | Nome | Username GitHub |
+|---:|---|---|
+| 53543 | Lara Filipa Nunes Picanço | |
+| 53572 | Guilherme Estevam Ferreira | |
+| 53584 | Tiago Gouveia Gomes | |
+| 53594 | Bruna da Graca Vicente Fernandes | |
+| 53604 | Miguel Diogo Prazeres Caldeira | |
+| 53607 | Danilo Gonçalves Mendes Pina | |
+| 53628 | Filipe Ribeiro de Abreu | |
+| 53638 | Martim Alexandre Felício Amaro | |
+| 53651 | Miguel Maria da Silva Evangelista | |
+| 53652 | Miguel Vasconcelos Botelho Ruivo | |
+| 53660 | Pedro Miguel Dias O'Connor Shirley | |
+| 53695 | Guilherme Tomas Alves Salgado Gama Mira | |
+| 53726 | Filipa Luz Justino | |
+| 53772 | João Pedro Martins Ramos | |
+| 53774 | Mário João Morais Serra Soares | |
+| 53784 | Alexandre Carvalho Lourenço Nunes Esteves | |
+| 53790 | Hugo Filipe Matos Gomes | |
+| 53799 | Leonardo Storckmann Silva | |
+| 53808 | Lino Miguel Porto Saragoça | |
+| 53859 | Filipa Arantes Ramos | |
+| 53894 | Ana Patrícia Pires Lopes Gonçalves | |
+| 53922 | Pedro Henrique Machado Silva Amorim | |
+| 53924 | Tomás Filipe Lobo da Silveira Santos | |
+| 53942 | Diogo Ferreira Maia | |
+| 54003 | Denis Gologan | |
+| 54011 | Luati Miguel Brazão Louro | |
+| 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
+| 54035 | Beatriz Oliveira Leme | |
+| 54134 | João Amaral Pinto Coelho | |
+| 54135 | Guilherme Estanislau dos Reis | |
+| 54193 | Tiago Rodrigo dos Reis Inês | |
+| 47652 | Diogo Casteleiro origem LEIRT | |
+| 50551 | João Gonçalves LEIC34d | |
+| 52698 | Diogo Rodrigues LEIC31d? | |
+| 53581 | Gonçalo Alves LEIC33d | |
+| 53805 | Bernardo Gomes origem LEIRT | |
+| 53770 | Diogo Garcia LEIC31d | |
+| 53410 | Luis Alves LEIC31d | |
