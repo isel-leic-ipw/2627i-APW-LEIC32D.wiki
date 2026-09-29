@@ -1,12 +1,12 @@
 | Nº | Nome | Username GitHub |
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
-| 53543 | Lara Filipa Nunes Picanço |LaraNunes07 |
-| 53572 | Guilherme Estevam Ferreira | guilhermeestevamferreira |
+| 53543 | Lara Filipa Nunes Picanço | |
+| 53572 | Guilherme Estevam Ferreira | |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes | |
 | 53604 | Miguel Diogo Prazeres Caldeira | |
-| 53607 | Danilo Gonçalves Mendes Pina | |
+| 53607 | Danilo Gonçalves Mendes Pina | PinaDanilo|
 | 53628 | Filipe Ribeiro de Abreu | fliplus |
 | 53638 | Martim Alexandre Felício Amaro | |
 | 53651 | Miguel Maria da Silva Evangelista | miguel-evangelista |
