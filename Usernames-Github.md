@@ -17,7 +17,7 @@
 | 53772 | João Pedro Martins Ramos | |
 | 53774 | Mário João Morais Serra Soares | |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves | |
-| 53790 | Hugo Filipe Matos Gomes | |
+| 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva | |
 | 53808 | Lino Miguel Porto Saragoça | |
 | 53859 | Filipa Arantes Ramos | |
