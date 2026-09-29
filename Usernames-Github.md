@@ -24,7 +24,7 @@
 | 53894 | Ana Patrícia Pires Lopes Gonçalves | |
 | 53922 | Pedro Henrique Machado Silva Amorim | |
 | 53924 | Tomás Filipe Lobo da Silveira Santos | |
-| 53942 | Diogo Ferreira Maia | |
+| 53942 | Diogo Ferreira Maia | Maneldasformigas |
 | 54003 | Denis Gologan | m0ldstz |
 | 54011 | Luati Miguel Brazão Louro |luati-louro |
 | 54013 | Lucas Alexandre Rodrigues Vieira dos Santos | |
