@@ -11,7 +11,7 @@
 | 53638 | Martim Alexandre Felício Amaro | Amels2 |
 | 53651 | Miguel Maria da Silva Evangelista | miguel-evangelista |
 | 53652 | Miguel Vasconcelos Botelho Ruivo | MIR201904 |
-| 53660 | Pedro Miguel Dias O'Connor Shirley | |
+| 53660 | Pedro Miguel Dias O'Connor Shirley | CereberosCode |
 | 53695 | Guilherme Tomas Alves Salgado Gama Mira | 53695isel|
 | 53726 | Filipa Luz Justino |filipaluz08-cpu |
 | 53772 | João Pedro Martins Ramos | justjonhy |
