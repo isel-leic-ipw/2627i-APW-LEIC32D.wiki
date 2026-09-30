@@ -15,7 +15,7 @@
 | 53695 | Guilherme Tomas Alves Salgado Gama Mira | 53695isel|
 | 53726 | Filipa Luz Justino |filipaluz08-cpu |
 | 53772 | João Pedro Martins Ramos | justjonhy |
-| 53774 | Mário João Morais Serra Soares | |
+| 53774 | Mário João Morais Serra Soares | MarioMorais21 |
 | 53784 | Alexandre Carvalho Lourenço Nunes Esteves |EstevesAlex |
 | 53790 | Hugo Filipe Matos Gomes |HuGomes07|
 | 53799 | Leonardo Storckmann Silva |LStorckmann-LEIC|
