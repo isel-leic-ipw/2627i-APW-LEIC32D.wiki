@@ -5,7 +5,7 @@
 | 53572 | Guilherme Estevam Ferreira | guilhermeestevamferreira |
 | 53584 | Tiago Gouveia Gomes | tgomes17 |
 | 53594 | Bruna da Graca Vicente Fernandes |brunadez09-dev |
-| 53604 | Miguel Diogo Prazeres Caldeira | |MiguelCaldeira53604|
+| 53604 | Miguel Diogo Prazeres Caldeira | MiguelCaldeira53604|
 | 53607 | Danilo Gonçalves Mendes Pina | PinaDanilo|
 | 53628 | Filipe Ribeiro de Abreu | fliplus |
 | 53638 | Martim Alexandre Felício Amaro | Amels2 |
@@ -41,9 +41,9 @@
 | 53410 | Luis Alves LEIC31d | |
 | 54151 | Rodrigo de Almeida Nicolau | Rodrigoo21 |
 | 53822 | Martim Filipe Prates Costa | costayx1 |
-| 53837 | Afonso Miguel da Costa Abranches | |
+| 53837 | Afonso Miguel da Costa Abranches | aabranchess007 |
 | 53829 | Pedro Coutinho Gonçalves |XPepo |
 | 53789 | David Alvarenga Alves | OMelhorAluno |
-
+| 53776 | Pedro Cruz | PedroCruz007 |
 
 
