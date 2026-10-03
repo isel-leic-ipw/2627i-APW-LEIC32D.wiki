@@ -38,7 +38,7 @@
 | 53581 | Gonçalo Alves LEIC33d | |
 | 53805 | Bernardo Gomes origem LEIRT |bernardorodriguesgomes2004-sudo|
 | 53770 | Diogo Garcia LEIC31d | diogomgarcia |
-| 53410 | Luis Alves LEIC31d | |
+| 53410 | Luis Alves LEIC31d | luisalvessss |
 | 54151 | Rodrigo de Almeida Nicolau | Rodrigoo21 |
 | 53822 | Martim Filipe Prates Costa | costayx1 |
 | 53837 | Afonso Miguel da Costa Abranches | aabranchess007 |
