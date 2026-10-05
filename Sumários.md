@@ -18,7 +18,7 @@
 
 ---
 
-# Enquadramento da UC de APW. Linguagem JavaScript (15-9-2025)
+# Enquadramento da UC de APW. Linguagem JavaScript (15-9-2026)
 
 - World Wide Web (WWW)
   - História
@@ -93,7 +93,9 @@
 
 ---
 
-# Node.js: Introdução (24-9-2025)
+# Javascript : Aula prática (17-9-2026)
+
+# Node.js: Introdução (24-9-2026)
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -116,7 +118,7 @@
      - npm run test
 ---
 
-# Node.js: Modelo assíncrono (24-9-2025)
+# Node.js: Modelo assíncrono (24-9-2026)
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
 - _Felix Geisendörfer_: “everything runs in parallel except your code.”
@@ -181,23 +183,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
 
-# Linguagem JavaScript: Funções Continuação (1-10-2025)
+# Linguagem JavaScript: Funções Continuação (1-10-2026)
 
 - Revisão da aula anterior
-- Pedidos HTTP GET usando Promises 
+- Pedidos HTTP GET usando Promises   
 
-<!--
-
-# Node.js: Modelo assíncrono (29-9-2025)
-
-- Revisão da aula anterior
-- Promise.resolve() e Promise.reject()
-- Fetch override
-- Modelos assíncronos:
-  - `async` / `await` - semelhante ao idioma síncrono.
-  
-
-# URIs e Protocolo HTTP (29-9-2025)
+# URIs e Protocolo HTTP (6-10-2025)
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -236,6 +227,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - 500, 502 e 504
 
 
+# Node.js: Modelo assíncrono (8-9-2025)
+
+- Promise.resolve() e Promise.reject()
+- Fetch override
+- Modelos assíncronos:
+  - `async` / `await` - semelhante ao idioma síncrono.
+
+<!--
 # Revisões (1-10-2025)
 
 # Aula Prática - Trabalho (6-10-2025)
