@@ -5,6 +5,8 @@ https://meet.google.com/icz-qoms-hpw
 ### LEIC32D - Inverno de 2026/2027
 Aulas de Arquitetura e Programação Web turma LEIC32D no inverno de 2026/2027
 
+
+* [1º Trabalho (individual)](1st-practical-assignment)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
