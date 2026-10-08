@@ -14,7 +14,7 @@
 
 
 This first practical assignment has 2 parts, and it should be **implemented and
-delivered individually** by each student in the individual submission repository.
+delivered individually** by each student in the individual submission repository (created by the teacher).
 
  The delivery dates are the following:
 
