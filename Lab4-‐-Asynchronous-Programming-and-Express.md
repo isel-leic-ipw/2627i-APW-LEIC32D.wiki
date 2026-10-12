@@ -38,7 +38,7 @@ promisifyFunction(crypto.randomBytes, 16)
 
 # Web API with Express
 
-## 1. Student Management API
+## Student Management API
 
 Using the **Express** library in Node.js, create a **Web API** to manage a collection of students stored in memory (using an array). Each student must have the following properties:
 
