@@ -158,7 +158,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
 
-# Linguagem JavaScript: Funções Continuação (29-9-2025)
+# Linguagem JavaScript: Funções Continuação (29-9-2026)
 
 - Higher-Order Functions
 
@@ -227,17 +227,50 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - 500, 502 e 504
 
 
-# Node.js: Modelo assíncrono (8-9-2025)
+# Node.js - Modelo Assíncrono (8-10-2026)
+  - `async` / `await` - semelhante ao idioma síncrono.
+
+# Node.js -Modelo Assíncrono (13-10-2026)
 
 - Promise.resolve() e Promise.reject()
 - Fetch override
-- Modelos assíncronos:
-  - `async` / `await` - semelhante ao idioma síncrono.
+- Função construtora de Promise
 
 <!--
-# Revisões (1-10-2025)
 
-# Aula Prática - Trabalho (6-10-2025)
+# Módulo Express  (15-10-2025)
+
+- Utilização do módulo 'express' para implementação de um servidor HTTP
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Routing_
+    - Determina como a aplicação responde a um pedido para um _endpoint_
+    - Registo de rotas/_endpoints_
+      - Método HTTP
+      - _path_
+      - _handler_ - função que é invocada quando há um pedido para a rota registada
+ 
+  - Passagem de parâmetros/dados por:
+    - _route parameters_
+    - query-string
+    - corpo do pedido
+
+  - Acesso ao corpo do pedido HTTP `req.body`
+    - É necessário um _middleware_ para cada `content-type`
+    - _Built-in middlewares_
+      - `express.static` - serve conteúdos estático
+      - `express.json` - _parsing_ de _payloads_ JSON
+      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+    - Para outros *content types* são necessários *middlewares* externos
+
+**Recursos**
+
+- [Express](https://expressjs.com)
+
+
+<!--
+
 
 # World Wide Web, URIs, Protocolo HTTP (Continuação) (8-10-2025)
 
