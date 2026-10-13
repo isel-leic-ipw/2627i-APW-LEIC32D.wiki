@@ -23,7 +23,7 @@ randomBytes(16, (err, buffer) => {
 ```
 
 
-**Example of Use:**
+**Example of Use with promises:**
 
 ```javascript
 randomBytesPromise(16)
