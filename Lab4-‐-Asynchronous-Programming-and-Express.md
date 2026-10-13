@@ -18,7 +18,7 @@ randomBytes(16, (err, buffer) => {
         return;
     }
 
-    console.log(buffer.toString('hex'));
+    console.log('Random bytes:', buffer.toString('hex'));
 });
 ```
 
