@@ -236,9 +236,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Fetch override
 - Função construtora de Promise
 
-<!--
 
-# Módulo Express  (15-10-2025)
+# Módulo Express  (15-10-2026)
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -269,10 +268,10 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Express](https://expressjs.com)
 
 
-<!--
 
 
-# World Wide Web, URIs, Protocolo HTTP (Continuação) (8-10-2025)
+
+# World Wide Web, URIs, Protocolo HTTP (Continuação) (20-10-2026)
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -369,7 +368,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-
+<!--
 # Módulo Express e Promises (08-10-2025)
 
 - Promises - Promise.all 
