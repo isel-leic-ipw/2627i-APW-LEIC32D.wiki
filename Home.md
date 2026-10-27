@@ -7,6 +7,7 @@ Aulas de Arquitetura e Programação Web turma LEIC32D no inverno de 2026/2027
 
 
 * [1º Trabalho (individual)](1st-practical-assignment)
+* [2º Trabalho em grupo](https://github.com/isel-leic-ipw/2627i-APW-LEIC31N/wiki/APW_IP-2627-1-A2)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
