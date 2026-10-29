@@ -368,6 +368,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
+# Desenho e implementação duma Web API (22/26-10-2025)
+
+- Desenho e documentação duma Web API para gestão de listas de compras
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - lists-webapi.js
+  - lists-services.js
+  - lists-data-mem.js
+- Implementação em memória - lists-data-mem.js
+
+
 <!--
 # Módulo Express e Promises (08-10-2025)
 
@@ -450,13 +462,13 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 # Desenho e implementação duma Web API (22-10-2025)
 
-- Desenho e documentação duma Web API para gestão de tarefas
+- Desenho e documentação duma Web API para gestão de listas de compras
 - Swagger
 - Divisão nos módulos
   - server.js
-  - tasks-web-api.js
-  - tasks-services.js
-  - tasks-data-mem.js
+  - lists-webapi.js
+  - lists-services.js
+  - lists-data-mem.js
 - Implementação em memória - tasks-data-mem.js
 
 
