@@ -10,7 +10,7 @@ Edit an entry with the student numbers for your group, separated by commas.
 * g07 - 47652, 53805, 53695 
 * g08 - 
 * g09 - 
-* g10 - 
+* g10 - 53770, 53772, 53822 
 * g11 - 
 * g12 - 
 * g13 -
