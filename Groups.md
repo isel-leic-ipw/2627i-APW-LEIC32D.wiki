@@ -1,0 +1,18 @@
+Edit an entry with the student numbers for your group, separated by commas.
+
+* g00 - 2246, 2234, 3332
+* g01 - 
+* g02 - 
+* g03 - 
+* g04 - 
+* g05 - 
+* g06 - 
+* g07 - 
+* g08 - 
+* g09 - 
+* g10 - 
+* g11 - 
+* g12 - 
+* g13 -
+* g14 -
+---
