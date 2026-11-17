@@ -368,7 +368,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# Desenho e implementação duma Web API (22/26-10-2025)
+# Desenho e implementação duma Web API (22/26-10-2026)
 
 - Desenho e documentação duma Web API para gestão de listas de compras
 - Swagger
@@ -379,14 +379,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - lists-data-mem.js
 - Implementação em memória - lists-data-mem.js
 
-# Continuação da implementação da Web API( 3-11-2025)
+# Continuação da implementação da Web API( 3-11-2026)
   - Introdução de utilizadores
   - Token Authentication
 
-# Continuação da implementação da Web API (5-11-2025)
+# Continuação da implementação da Web API (5-11-2026)
   - Tratamento de erros
 
-# Linguagem HTML (10-11-2025)
+# Linguagem HTML (10-11-2026)
 
 - _Hypertext Markup Language (HTML)_
   - Define a estrutura e significado (semântica) dos documentos
@@ -404,7 +404,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
 
-# Handlebars (12-11-2025)
+# Handlebars (12-11-2026)
 
 - npm install hbs
 - Handlebars templates
@@ -422,10 +422,10 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 [Handlebars](https://github.com/pillarjs/hbs)
 
    
-#  Injeção de dependências (17-11-2025)
+#  Injeção de dependências (17-11-2026)
 - Implementação módulo lista-data-elastic.js  
 
-#  Aula prática (19-11-2025)
+#  Aula prática (19-11-2026)
 
 <!--
 # Linguagem HTML (10-11-2025)
