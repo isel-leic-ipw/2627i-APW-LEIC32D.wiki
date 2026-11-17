@@ -379,6 +379,92 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - lists-data-mem.js
 - Implementação em memória - lists-data-mem.js
 
+# Continuação da implementação da Web API( 3-11-2025)
+  - Introdução de utilizadores
+  - Token Authentication
+
+# Continuação da implementação da Web API (5-11-2025)
+  - Tratamento de erros
+
+# Linguagem HTML (10-11-2025)
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura base de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+- Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
+
+# Handlebars (12-11-2025)
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo lists-web-site.js (2ª versão com handlebars)
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
+   
+#  Injeção de dependências (17-11-2025)
+- Implementação módulo lista-data-elastic.js  
+
+#  Aula prática (19-11-2025)
+
+<!--
+# Linguagem HTML (10-11-2025)
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura base de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+- Implementação do módulo tasks-web-ui.js
+
+# Handlebars (12-11-2025)
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo tasks-web-ui.js
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
+# Aula prática (17-11-2
+
 
 <!--
 # Módulo Express e Promises (08-10-2025)
