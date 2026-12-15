@@ -496,5 +496,5 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
-# Aula prática (18-12-2026)
+# Aula prática (17-12-2026)
 
