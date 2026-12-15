@@ -427,200 +427,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 #  Aula prática (19-11-2026)
 
-<!--
-# Linguagem HTML (10-11-2025)
-
-- _Hypertext Markup Language (HTML)_
-  - Define a estrutura e significado (semântica) dos documentos
-  - Elementos, marcas (_Tags_) e Atributos
-  - Nós de texto
-  - Estrutura base de um Documento HTML:
-    - `<!DOCTYPE html>`
-    - `<html>`
-    - `<body>`
-    - `<head>`
-    - `<meta charset="utf-8">`
-  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
-  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
-  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
-
-- Implementação do módulo tasks-web-ui.js
-
-# Handlebars (12-11-2025)
-
-- npm install hbs
-- Handlebars templates
-  - `view`
-  - `model` 
-  - Instruções de controlo de fluxo na _view handlebars_ : 
-    - `{{#each property-array}} … {{/each}}`
-    - `{{#if }} ...{{else }}`
-  - Integração com Express - ver módulo server.js
-
-- Implementação do módulo tasks-web-ui.js
-
-**Recursos**
-
-[Handlebars](https://github.com/pillarjs/hbs)
-
-# Aula prática (17-11-2
-
-
-<!--
-# Módulo Express e Promises (08-10-2025)
-
-- Promises - Promise.all 
-
-- Utilização do módulo 'express' para implementação de um servidor HTTP
-
-- Módulo Express:
-  - Módulo que disponibiliza uma *framework web* robusta e extensível
-  - _Routing_
-    - Determina como a aplicação responde a um pedido para um _endpoint_
-    - Registo de rotas/_endpoints_
-      - Método HTTP
-      - _path_
-      - _handler_ - função que é invocada quando há um pedido para a rota registada
- 
-  - Passagem de parâmetros/dados por:
-    - _route parameters_
-    - query-string
-    - corpo do pedido
-
-  - Acesso ao corpo do pedido HTTP `req.body`
-    - É necessário um _middleware_ para cada `content-type`
-    - _Built-in middlewares_
-      - `express.static` - serve conteúdos estático
-      - `express.json` - _parsing_ de _payloads_ JSON
-      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
-    - Para outros *content types* são necessários *middlewares* externos
-
-**Recursos**
-
-- [Express](https://expressjs.com)
-
-# Módulo Express(continuação) e Promises(13-10-2025)
-
-- Função construtora Promise
-- Exercícios
-
-# ElasticSearch e Revisões sobre Promises (15-10-2025) 
-
-- ElasticSearch - _schema-free_ + RESTful + NoSQL
-- ElasticSearch - Armazena e indexa documentos JSON via HTTP
-- _run_: `> elasticsearch`
-- RESTFull API
-- Elastic - Recursos = Documentos JSON
-- Documentos JSON URI = `elastic host``/``indice``/``type`
-   - `curl http://localhost:9200/_cat/indices` -- listar índices
-   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
-   - `curl http://localhost:9200/books` -- detalhes de um índice, e.g. `books`
-   - `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
-   - `curl http://localhost:9200/books/_doc/b01` -- detalhes de um documento com `_id` = `b01`
-- Manipular: 
-  - `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
-  - `curl -X DELETE http://localhost:9200/books` -- Apagar índice
-  - `curl -X DELETE http://localhost:9200/books/_doc/b01` -- Apagar o documento com `_id` = `b01`
-  - `curl -X POST` versus `PUT` para criar um documento.
-
-```curl
-> curl -X PUT --data '{ "name" : "Filipe" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc/b01
-> curl -X POST --data '{ "name" : "Joao" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc
-```
----
-
-**Recursos**
-
-- [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
-
-# Express Middlewares (20-10-2025)
-
-- Exercicio 5 
-- _Middlewares_
-    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
-    - função com o descritor `(req, resp, next) => void`
-    - Podem realizar as seguintes tarefas:
-      - Executar código
-      - Alterar os objetos `Request` e `Response`
-      - Terminar o pedido (enviando a resposta)
-      - Invocar o _middleware_ seguinte
-
-
-# Desenho e implementação duma Web API (22-10-2025)
-
-- Desenho e documentação duma Web API para gestão de listas de compras
-- Swagger
-- Divisão nos módulos
-  - server.js
-  - lists-webapi.js
-  - lists-services.js
-  - lists-data-mem.js
-- Implementação em memória - tasks-data-mem.js
-
-
-# Aula prática (27-10-2025)
-
-# Continuação da implementação da Web API( 29-10-2025)
-  - Introdução de utilizadores
-  - Token Authentication
-
-# Continuação da implementação da Web API (3-11-2025)
-  - Tratamento de erros
-   
-#  Aula prática para o trabalho (5-11-2025)
-
-# Linguagem HTML (10-11-2025)
-
-- _Hypertext Markup Language (HTML)_
-  - Define a estrutura e significado (semântica) dos documentos
-  - Elementos, marcas (_Tags_) e Atributos
-  - Nós de texto
-  - Estrutura base de um Documento HTML:
-    - `<!DOCTYPE html>`
-    - `<html>`
-    - `<body>`
-    - `<head>`
-    - `<meta charset="utf-8">`
-  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
-  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
-  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
-
-- Implementação do módulo tasks-web-ui.js
-
-# Handlebars (12-11-2025)
-
-- npm install hbs
-- Handlebars templates
-  - `view`
-  - `model` 
-  - Instruções de controlo de fluxo na _view handlebars_ : 
-    - `{{#each property-array}} … {{/each}}`
-    - `{{#if }} ...{{else }}`
-  - Integração com Express - ver módulo server.js
-
-- Implementação do módulo tasks-web-ui.js
-
-**Recursos**
-
-[Handlebars](https://github.com/pillarjs/hbs)
-
-# Aula prática (17-11-2025)
-
-# HTML Forms (19-11-2025)
+# HTML Forms (24-11-2026)
 
 - HTML Forms
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
- - Post/Redirect/Get - ver tasks-web-ui.js
+ - Post/Redirect/Get - ver lists-web-site.js
  
 
-# Tasks - ElasticSearch (24-11-2025)
-
-- Revisão ElasticSearch
-- tasks-api.test.js
+# Aula prática (26-11-2026)
 
 
-# Cascading Style Sheets (26-11-2025)
+# Cascading Style Sheets (3-12-2026)
 
 - `express.static` - serve conteúdos estático
 - _Cascading Style Sheets (CSS)_
@@ -635,7 +453,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - Descendentes: `p span`
     - Filhos: `p > span`
 - Bootstrap
-- Handlebars - layout.hbs e {{{body}}}
 
 **Recursos**
 
@@ -646,33 +463,16 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Cookies e Estado de sessão (3-12-2025)
+# Cookies e Estado de sessão (10-12-2026)
 
 - _Cookies_
    - Request header `Cookie`
    - Response header `Set-Cookie`
    - Atributos: `Expire`, `path`, etc.
-   - Módulo `cookie-parser`
-   - Exemplo de utilização de cookies - cesto de compras
-
-- Módulo _expressSession_
-   - Exemplo de utilização com o cesto de compras
+   - Exemplo de utilização de cookies - cesto de compras/login na aplicação das listas de compras
 
 
-# Módulo Passport (3-12-2025)
-
-- Passport middlewares
-   - `passport.initialize()`
-   - `passport.session()`
-
-- Functions
-  - login and logout
-  - serialize and deserialize
-
-- Exemplo de uso do passport
-
-
-# JavaScript no browser. Document Object Model (10-12-2025)
+# JavaScript no browser. Document Object Model (15-12-2026)
 
 - Document Object Model (DOM)
   - Define a estrutura lógica, forma de acesso e manipulação de documentos.
@@ -691,40 +491,10 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
         }
     ```
 
-- Fetch API
-  - Interface assíncrona baseada em Promises para obter recursos da rede
-  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
-  - Utilização básica:
-
-  ```javascript
-  fetch('http://localhost:8080/tasks')
-    .then(function(response) {
-      return response.json();
-    })
-    .then(function(tasks) {
-      console.log(JSON.stringify(tasks));
-    });
-  ```
-
 **Recursos**
 
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
+# Aula prática (18-12-2026)
 
-# JavaScript no browser e Handlebars Layout(15-12-2025)
-
-- Exemplos na aplicação de tarefas
-  - Remoção duma tarefa 
-  - Alterar uma tarefa
-
-- Testes de integração
-   - supertest - npm install supertest --save-dev
-   - tasks-api.test.js
-
-# Aula prática (17-12-2025)
-
-
-
-  
---!>
