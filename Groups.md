@@ -2,7 +2,7 @@ Edit an entry with the student numbers for your group, separated by commas.
 
 * g00 - 2246, 2234, 3332
 * g01 - 53584, 54011, 53924
-* g02 - 54003, 54151
+* g02 - 54151
 * g03 - 53572, 53726 
 * g04 - 53829, 53808, 53942
 * g05 - 53638, 53543
@@ -18,6 +18,7 @@ Edit an entry with the student numbers for your group, separated by commas.
 * g15 - 52698, 53652
 * g16 - 53660, 53922, 53604
 * g17 - 54135, 54134 
+* g18 - 54003
 
 
 ---
